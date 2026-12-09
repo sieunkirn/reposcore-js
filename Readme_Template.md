@@ -1,4 +1,13 @@
 # reposcore-js
+
+> 오픈소스 수업의 GitHub PR과 이슈 기여도를 계산하는 Node.js CLI의 개인 포크입니다.
+
+**아카이브** · [원본 프로젝트](https://github.com/oss2025hnu/reposcore-js)
+
+## 주요 내용
+
+- 결과를 텍스트·표·차트로 확인할 수 있으며 출력 경로, 차트 테마와 캐시 옵션을 제공합니다.
+
 A CLI for scoring student participation in an open-source class repo, implemented in JavaScript (Node.js).
 
 ## Install dependencies
